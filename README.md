@@ -64,3 +64,5 @@ every restart.
 - Free plan: 100 GB/month, 1M requests/month, US East region.
 - Keep the node private; do not publish the UUID or share link.
 <!-- Trigger NexaCloud deploy -->
+
+<!-- redeploy 2026-12-14 -->
